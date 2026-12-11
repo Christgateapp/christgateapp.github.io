@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ChristGate — Bible App Blocker &amp; Screen Time Sanctuary for iPhone</title>
-  <meta name="description" content="ChristGate places a quiet, sacred gate in front of distracting apps on iPhone. Pause with 3 Bible verses and prayer before scrolling. 100% offline, private, zero ads." />
+  <meta name="description" content="ChristGate places a quiet gate in front of distracting apps on iPhone. Pause with 3 Bible verses and prayer before scrolling. 100% offline, private, zero ads." />
   <meta name="keywords" content="ChristGate, ChristGate app, ChristGate iPhone, Bible app blocker, Christian screen time app, offline Bible iOS" />
   <meta name="author" content="Eric Ciccotti" />
   <meta name="robots" content="index, follow" />
@@ -15,7 +15,6 @@
   <link rel="alternate" hreflang="x-default" href="https://christgateapp.github.io/" />
   <meta name="apple-itunes-app" content="app-id=6836354738" />
 
-  <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ChristGate" />
   <meta property="og:title" content="ChristGate — Bible App Blocker &amp; Screen Time Sanctuary" />
@@ -23,13 +22,18 @@
   <meta property="og:url" content="https://christgateapp.github.io/" />
   <meta property="og:image" content="https://christgateapp.github.io/assets/02_christgate_first.jpg" />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ChristGate — Bible App Blocker for iPhone" />
-  <meta name="twitter:description" content="A quiet, sacred Screen Time gate with 3D offline Bibles in 10 languages. Zero ads, zero tracking." />
+  <meta name="twitter:description" content="A quiet Screen Time gate with offline Bibles in 10 languages. Zero ads, zero tracking." />
   <meta name="twitter:image" content="https://christgateapp.github.io/assets/02_christgate_first.jpg" />
 
-  <link rel="icon" type="image/png" href="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/cc/82/a5cc8237-7d47-9d32-1c09-41204aab4c52/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg" />
+  <link rel="icon" type="image/png" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icon-512.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
 
   <script type="application/ld+json">
   {
@@ -43,13 +47,13 @@
     "url": "https://christgateapp.github.io/",
     "downloadUrl": "https://apps.apple.com/app/id6836354738",
     "installUrl": "https://apps.apple.com/app/id6836354738",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/cc/82/a5cc8237-7d47-9d32-1c09-41204aab4c52/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "image": "https://christgateapp.github.io/assets/icon-512.png",
     "screenshot": [
       "https://christgateapp.github.io/assets/01_break_doomscrolling.jpg",
       "https://christgateapp.github.io/assets/02_christgate_first.jpg",
       "https://christgateapp.github.io/assets/03_bible_clouds.jpg"
     ],
-    "description": "ChristGate places a quiet, sacred gate in front of your most distracting iPhone apps using Apple's native Screen Time technology. Read 1, 3, or 5 Bible verses and pause in prayer before unlocking.",
+    "description": "ChristGate places a quiet gate in front of your most distracting iPhone apps using Apple's native Screen Time technology. Read 1, 3, or 5 Bible verses and pause in prayer before unlocking.",
     "author": {
       "@type": "Person",
       "name": "Eric Ciccotti",
@@ -96,180 +100,320 @@
     ]
   }
   </script>
-
-  <style>
-    :root {
-      --bg: #0c0e16;
-      --bg-card: #151926;
-      --border: rgba(242, 202, 82, 0.24);
-      --gold: #f2ca52;
-      --sky: #7cc4fa;
-      --text: #f5f1e6;
-      --muted: #b7becf;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: radial-gradient(circle at 50% 0%, #17223b 0%, var(--bg) 52%);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    a { color: var(--gold); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .container { max-width: 960px; margin: 0 auto; padding: 28px 20px 64px; }
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 40px;
-      font-size: 0.95rem;
-    }
-    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; color: var(--text); font-size: 1.05rem; }
-    .brand img { width: 32px; height: 32px; border-radius: 8px; }
-    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
-    .lang-pill {
-      padding: 4px 10px;
-      border-radius: 999px;
-      border: 1px solid rgba(255,255,255,0.2);
-      color: var(--text);
-      font-size: 0.85rem;
-    }
-    .hero { text-align: center; padding: 16px 0 38px; }
-    .hero-icon {
-      width: 104px; height: 104px; border-radius: 24px;
-      box-shadow: 0 18px 44px rgba(0,0,0,0.45), 0 0 0 1px rgba(255,255,255,0.12);
-      margin-bottom: 18px;
-    }
-    .pill {
-      display: inline-block; padding: 5px 14px; border-radius: 999px;
-      background: rgba(124,196,250,0.14); border: 1px solid rgba(124,196,250,0.35);
-      color: var(--sky); font-size: 0.85rem; font-weight: 600; margin-bottom: 14px;
-    }
-    h1 { margin: 0 0 14px; font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.15; color: var(--gold); letter-spacing: -0.02em; }
-    .verse { font-family: Georgia, "Times New Roman", serif; font-style: italic; color: #e9dec0; margin: 0 auto 14px; max-width: 620px; font-size: 1.08rem; }
-    .subtitle { color: var(--muted); max-width: 660px; margin: 0 auto 28px; font-size: 1.08rem; }
-    .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
-    .btn-primary {
-      display: inline-block; background: linear-gradient(135deg, #f2ca52, #e0aa2d); color: #14120c;
-      font-weight: 700; padding: 13px 24px; border-radius: 12px; box-shadow: 0 10px 26px rgba(242,202,82,0.25);
-    }
-    .btn-primary:hover { text-decoration: none; filter: brightness(1.05); }
-    .btn-secondary {
-      display: inline-block; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16);
-      color: var(--text); font-weight: 600; padding: 13px 22px; border-radius: 12px;
-    }
-    .btn-secondary:hover { text-decoration: none; background: rgba(255,255,255,0.1); }
-    .shots {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-      margin: 34px 0 14px;
-    }
-    .shots img {
-      width: 100%;
-      border-radius: 20px;
-      border: 1px solid rgba(255,255,255,0.12);
-      box-shadow: 0 14px 36px rgba(0,0,0,0.45);
-      display: block;
-    }
-    h2 { color: var(--gold); font-size: 1.45rem; margin: 40px 0 16px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
-    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
-    .card h3 { margin: 0 0 8px; color: var(--sky); font-size: 1.06rem; }
-    .card p { margin: 0; color: var(--muted); font-size: 0.96rem; }
-    .faq-item { background: var(--bg-card); border: 1px solid rgba(255,255,255,0.09); border-radius: 14px; padding: 18px 22px; margin-bottom: 12px; }
-    .faq-item h3 { margin: 0 0 6px; font-size: 1.02rem; color: var(--text); }
-    .faq-item p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-    footer {
-      margin-top: 52px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.1);
-      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--muted); font-size: 0.9rem;
-    }
-  </style>
 </head>
 <body>
-  <div class="container">
-    <nav>
-      <a class="brand" href="./">
-        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/cc/82/a5cc8237-7d47-9d32-1c09-41204aab4c52/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg" alt="ChristGate App Icon" />
-        <span>ChristGate</span>
-      </a>
-      <div class="nav-links">
-        <a href="support.html">Support &amp; FAQ</a>
+  <div class="hero-stage">
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="./">
+          <img src="assets/icon-192.png" alt="ChristGate" width="34" height="34" />
+          <span>ChristGate</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a class="nav-hide-mobile" href="#how-it-works">How it works</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a class="nav-lang" href="fr/" hreflang="fr">FR</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="wrap hero-grid" aria-label="Overview">
+      <div>
+        <p class="hero-epigraph">&ldquo;I am the gate; whoever enters through Me will be saved.&rdquo; &mdash; John 10:9</p>
+        <h1 class="hero-title">ChristGate first.<br />Scrolling second.</h1>
+        <p class="hero-lead">
+          Willpower alone wasn&rsquo;t built for feeds designed to hijack your mornings and nights. ChristGate places a quiet Screen Time gate in front of your most distracting iPhone apps&mdash;so before you scroll, you pause with three verses of Scripture.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-appstore" href="https://apps.apple.com/app/id6836354738" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+            </svg>
+            <span>Download on the App Store</span>
+          </a>
+          <a class="btn-quiet" href="#how-it-works">See how the gate works</a>
+        </div>
+        <p class="hero-note">For iPhone (iOS 17+). Full 10-language offline Bible included free forever.</p>
+      </div>
+
+      <div class="hero-device-col">
+        <div class="iphone-frame">
+          <div class="iphone-screen">
+            <img
+              id="hero-phone-img"
+              src="assets/screen-shield.webp"
+              alt="ChristGate sky-blue Screen Time shield reading ChristGate first, Scrolling second"
+              width="680"
+              height="1472"
+            />
+          </div>
+        </div>
+        <div class="screen-tabs" role="tablist" aria-label="App screens">
+          <button
+            class="screen-tab"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-src="assets/screen-shield.webp"
+            data-alt="ChristGate sky-blue Screen Time shield reading ChristGate first, Scrolling second"
+            data-caption="The Screen Time shield intercepts reflex taps."
+          >Shield</button>
+          <button
+            class="screen-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-src="assets/screen-bible-clouds.webp"
+            data-alt="3D leather and gold World English Bible resting in sunlit clouds"
+            data-caption="Your 3D leather Bible opens above the clouds."
+          >3D Bible</button>
+          <button
+            class="screen-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-src="assets/screen-verses.webp"
+            data-alt="Psalm 23 verse one with illuminating study commentary"
+            data-caption="Press and hold to read three verses word by word."
+          >Verses</button>
+          <button
+            class="screen-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-src="assets/screen-dashboard.webp"
+            data-alt="ChristGate Today dashboard showing guarded apps, verses read, and time redeemed"
+            data-caption="Your daily progress and redeemed minutes."
+          >Today</button>
+        </div>
+        <p class="screen-caption" id="hero-phone-caption">The Screen Time shield intercepts reflex taps.</p>
+      </div>
+    </section>
+  </div>
+
+  <main>
+    <section id="how-it-works" class="band-vellum">
+      <div class="wrap">
+        <h2 class="section-heading">What happens when habit pulls your thumb</h2>
+        <p class="section-intro">
+          ChristGate uses Apple&rsquo;s native Screen Time framework to step between impulse and attention. Select each moment to preview it on iPhone.
+        </p>
+
+        <div class="walkthrough">
+          <ol class="step-list" role="tablist" aria-label="Four steps of the ChristGate pause">
+            <li>
+              <button
+                class="step-btn"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-src="assets/screen-hand.webp"
+                data-alt="Pause for Christ before you scroll screen with reaching hand"
+              >
+                <span class="step-num">1.</span>
+                <span>
+                  <span class="step-title">Choose the apps that steal your peace</span>
+                  <span class="step-desc">Pick social feeds, short-video apps, or websites inside Apple&rsquo;s private Screen Time selector, and choose a daily rhythm of 1, 3, or 5 verses.</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="step-btn"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-src="assets/screen-shield.webp"
+                data-alt="ChristGate Screen Time shield with Read Word and Close the app buttons"
+              >
+                <span class="step-num">2.</span>
+                <span>
+                  <span class="step-title">Meet the Shield instead of the feed</span>
+                  <span class="step-desc">Whenever you tap a guarded app out of habit, ChristGate&rsquo;s sky-blue Shield steps in gently. You can close the app right away or tap &ldquo;Read Word.&rdquo;</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="step-btn"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-src="assets/screen-bible-clouds.webp"
+                data-alt="3D leather and gold Bible waiting to be swiped open"
+              >
+                <span class="step-num">3.</span>
+                <span>
+                  <span class="step-title">Open your leather-and-gold Bible</span>
+                  <span class="step-desc">Swipe open your Bible, always bookmarked to the exact verse where you left off. Hold the page to illuminate each verse word by word at your own pace.</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="step-btn"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-src="assets/screen-verses.webp"
+                data-alt="Verse 1 of 3 reading screen with Psalm 23 and verse insight"
+              >
+                <span class="step-num">4.</span>
+                <span>
+                  <span class="step-title">Walk away in peace, or unlock mindfully</span>
+                  <span class="step-desc">After reading and praying, either close the distracting app completely or unlock a bounded 15, 30, or 45-minute window before the gate closes again.</span>
+                </span>
+              </button>
+            </li>
+          </ol>
+
+          <div class="walkthrough-stage">
+            <div class="iphone-frame">
+              <div class="iphone-screen">
+                <img
+                  id="walkthrough-phone-img"
+                  src="assets/screen-hand.webp"
+                  alt="Pause for Christ before you scroll screen with reaching hand"
+                  width="680"
+                  height="1472"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-paper">
+      <div class="wrap bible-split">
+        <div class="paired-screens">
+          <div class="shot-card">
+            <img
+              src="assets/screen-choose-bible.webp"
+              alt="Choose Your Bible screen with KJV, World English Bible Catholic Canon, and Study editions"
+              width="680"
+              height="1472"
+            />
+          </div>
+          <div class="shot-card offset">
+            <img
+              src="assets/screen-bible-tab.webp"
+              alt="Offline Bible tab showing Psalm 24 with verse insight and personal notes"
+              width="680"
+              height="1472"
+            />
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-heading">Read through Scripture without forcing a habit</h2>
+          <p class="section-intro" style="margin-bottom: 18px;">
+            Six scroll urges a day at three verses each adds up to more than 120 verses every week. Instead of jumping between random quotes, ChristGate carries you forward chapter by chapter from where you stopped.
+          </p>
+
+          <div class="edition-list">
+            <div class="edition-item">
+              <h3>Four Bible traditions</h3>
+              <p>Protestant Classic (66 books), Catholic Complete (73 books), Darby Study, and Orthodox Tradition.</p>
+            </div>
+            <div class="edition-item">
+              <h3>Insights &amp; private notes</h3>
+              <p>Tap any verse to read its historical context or write personal reflections stored only on your iPhone.</p>
+            </div>
+          </div>
+
+          <p class="lang-line">
+            <strong>10 offline languages bundled inside the app:</strong> English, French, Spanish, Portuguese, German, Italian, Korean, Dutch, Polish, and Indonesian.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="cloister-panel">
+        <div>
+          <h2>Built quiet and private from the inside out</h2>
+          <p>
+            ChristGate requires no account, no login, and no internet connection. Every public-domain Bible translation and personal note lives inside your iPhone.
+          </p>
+          <p>
+            When you shield apps, Apple&rsquo;s <code>FamilyControls</code> framework keeps your selected apps as opaque tokens inside your device&rsquo;s local container. Neither the developer nor any third party can see what you open or block, and the app never asks for camera, microphone, or location access.
+          </p>
+        </div>
+
+        <div class="pricing-box">
+          <h3>Free Bible forever. Optional Pro shield.</h3>
+          <p style="margin: 0; font-size: 0.94rem; color: var(--ink-2);">
+            Read all 10 offline Bible editions and keep personal notes for free with zero ads. Upgrade to <strong>ChristGate Covenant Pro</strong> for unlimited app blocking, custom schedules, and verse insights.
+          </p>
+          <ul class="pricing-rows">
+            <li>
+              <strong>Annual Covenant</strong>
+              <span>7-day free trial, then $49.99/yr</span>
+            </li>
+            <li>
+              <strong>Weekly Covenant</strong>
+              <span>$6.99/week, cancel anytime</span>
+            </li>
+            <li>
+              <strong>Founding Offer (-50%)</strong>
+              <span>$24.99/yr, no trial</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="wrap-narrow">
+        <h2 class="section-heading">Common questions</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>What is ChristGate?</summary>
+            <div class="faq-body">
+              <p><strong>ChristGate: Bible App Blocker</strong> (<em>ChristGate : Bloqueur &amp; Bible</em> in French) is an iOS Screen Time sanctuary created by Eric Ciccotti to help Christians trade reflex scrolling for daily Scripture and prayer.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>What stays free without a subscription?</summary>
+            <div class="faq-body">
+              <p>Your complete 10-language offline Bible reader, bookmarking, and personal verse notes remain 100% free forever with zero ads. New users also receive complimentary live Shield discovery passes before deciding on ChristGate Covenant Pro.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Does ChristGate track my app usage or require an account?</summary>
+            <div class="faq-body">
+              <p>No. There are no user accounts, no analytics trackers, and no ads. Screen Time tokens stay strictly inside Apple&rsquo;s on-device <code>FamilyControls</code> container on your iPhone.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>How do I get help or restore a subscription?</summary>
+            <div class="faq-body">
+              <p>Open ChristGate &rsaquo; Settings and tap <strong>Restore Purchases</strong> to sync your Apple ID entitlement. For direct help, visit <a href="support.html">Support &amp; FAQ</a> or email <a href="mailto:eric.ciccotti@gmail.com">eric.ciccotti@gmail.com</a>.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <img src="assets/icon-192.png" alt="" width="24" height="24" />
+        <span>&copy; 2026 ChristGate &mdash; Eric Ciccotti (<code>com.ericciccotti.versegate</code>)</span>
+      </div>
+      <div class="footer-links">
+        <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms (EULA)</a>
-        <a class="lang-pill" href="fr/">FR</a>
+        <a href="fr/" hreflang="fr">Fran&ccedil;ais</a>
       </div>
-    </nav>
+    </div>
+  </footer>
 
-    <section class="hero">
-      <img class="hero-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/cc/82/a5cc8237-7d47-9d32-1c09-41204aab4c52/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" alt="ChristGate iOS App Icon" />
-      <div class="pill">iPhone &bull; iOS 17+ &bull; 100% Offline &amp; Private</div>
-      <h1>ChristGate first.<br />Scrolling second.</h1>
-      <p class="verse">&ldquo;I am the gate; whoever enters through Me will be saved.&rdquo; &mdash; John 10:9</p>
-      <p class="subtitle">
-        ChristGate is a quiet, sacred Bible app blocker for iPhone. Before social feeds or distracting apps open, pause with 3 verses of Scripture and a moment of prayer.
-      </p>
-      <div class="cta-row">
-        <a class="btn-primary" href="https://apps.apple.com/app/id6836354738" target="_blank" rel="noopener">Download on the App Store</a>
-        <a class="btn-secondary" href="fr/">Version Fran&ccedil;aise</a>
-      </div>
-
-      <div class="shots">
-        <img src="assets/01_break_doomscrolling.jpg" alt="ChristGate breaks doomscrolling with Scripture" loading="lazy" />
-        <img src="assets/02_christgate_first.jpg" alt="ChristGate Screen Time Shield" loading="lazy" />
-        <img src="assets/03_bible_clouds.jpg" alt="ChristGate 3D leather and gold Bible in the clouds" loading="lazy" />
-      </div>
-    </section>
-
-    <section>
-      <h2>How ChristGate Guards Your Heart &amp; Time</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>1. Set Your Sacred Gate</h3>
-          <p>Choose distracting apps, categories, or websites using Apple&rsquo;s native, privacy-preserving Screen Time (FamilyControls) framework.</p>
-        </div>
-        <div class="card">
-          <h3>2. Pause Before the Scroll</h3>
-          <p>Whenever habit pulls you toward a guarded app, ChristGate steps in gently with a sky-blue Sacred Shield and invites you into Scripture.</p>
-        </div>
-        <div class="card">
-          <h3>3. 3D Bible in the Clouds</h3>
-          <p>Tap your leather-and-gold 3D Bible and read 1, 3, or 5 verses word by word across Protestant (66), Catholic (73), Darby Study, or Orthodox editions.</p>
-        </div>
-        <div class="card">
-          <h3>4. 100% Offline &amp; Private</h3>
-          <p>Full public-domain Bibles in 10 languages live inside your iPhone. Zero account required, zero ads, zero microphone access, and zero tracking.</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Frequently Asked Questions</h2>
-      <div class="faq-item">
-        <h3>What is ChristGate?</h3>
-        <p><strong>ChristGate: Bible App Blocker</strong> (<em>ChristGate : Bloqueur &amp; Bible</em> in French) is an iOS Screen Time sanctuary created by Eric Ciccotti to help Christians trade mindless scrolling for daily Scripture and prayer.</p>
-      </div>
-      <div class="faq-item">
-        <h3>What is included for free?</h3>
-        <p>Your complete 10-language offline Bible reader and personal verse notes remain 100% free forever with no ads. ChristGate Covenant Pro unlocks unlimited Screen Time app protection, custom schedules, and verse-by-verse study insights (with a 7-day free trial on the annual plan).</p>
-      </div>
-      <div class="faq-item">
-        <h3>Need help or billing support?</h3>
-        <p>Visit our <a href="support.html">Support &amp; FAQ</a> page or email <a href="mailto:eric.ciccotti@gmail.com">eric.ciccotti@gmail.com</a>.</p>
-      </div>
-    </section>
-
-    <footer>
-      <span>&copy; 2026 ChristGate &bull; Eric Ciccotti (<code>com.ericciccotti.versegate</code>)</span>
-      <span>
-        <a href="support.html">Support</a> &bull;
-        <a href="privacy.html">Privacy</a> &bull;
-        <a href="terms.html">Terms (EULA)</a>
-      </span>
-    </footer>
-  </div>
+  <script src="assets/site.js" defer></script>
 </body>
 </html>
