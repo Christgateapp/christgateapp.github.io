@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://christgateapp.github.io/sitemap.xml
