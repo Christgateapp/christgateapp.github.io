@@ -20,12 +20,12 @@
   <meta property="og:title" content="ChristGate — Bible App Blocker &amp; Screen Time Sanctuary" />
   <meta property="og:description" content="ChristGate first. Scrolling second. Put Scripture in front of distracting apps on iPhone. 100% offline in 10 languages." />
   <meta property="og:url" content="https://christgateapp.github.io/" />
-  <meta property="og:image" content="https://christgateapp.github.io/assets/02_christgate_first.jpg" />
+  <meta property="og:image" content="https://christgateapp.github.io/assets/og-card.jpg" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ChristGate — Bible App Blocker for iPhone" />
   <meta name="twitter:description" content="A quiet Screen Time gate with offline Bibles in 10 languages. Zero ads, zero tracking." />
-  <meta name="twitter:image" content="https://christgateapp.github.io/assets/02_christgate_first.jpg" />
+  <meta name="twitter:image" content="https://christgateapp.github.io/assets/og-card.jpg" />
 
   <link rel="icon" type="image/png" href="assets/icon-192.png" />
   <link rel="apple-touch-icon" href="assets/icon-512.png" />
@@ -64,7 +64,7 @@
       "price": "0",
       "priceCurrency": "USD"
     },
-    "inLanguage": ["en", "fr", "es", "pt", "de", "it", "ko", "nl", "pl", "id"]
+    "inLanguage": ["en", "fr", "es", "pt", "de", "it", "ko", "nl", "pl", "fil"]
   }
   </script>
 
@@ -86,7 +86,7 @@
         "name": "Is ChristGate free and offline?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The complete offline Bible reader in 10 languages (Protestant, Catholic 73-book canon, Darby Study, and Orthodox tradition) is free forever with zero ads. ChristGate Covenant Pro unlocks unlimited Screen Time app protection, custom schedules, and verse-by-verse study insights."
+          "text": "The complete offline Bible reader in 10 languages (Protestant, Catholic Canon with 73-book French edition, Darby Study, and Orthodox tradition) is free forever with zero ads. ChristGate Covenant Pro unlocks unlimited Screen Time app protection, custom schedules, and verse-by-verse study insights."
         }
       },
       {
@@ -139,7 +139,7 @@
       </div>
 
       <div class="hero-device-col">
-        <div class="iphone-frame">
+        <div class="iphone-frame" id="hero-phone-panel" role="tabpanel" aria-labelledby="hero-tab-0">
           <div class="iphone-screen">
             <img
               id="hero-phone-img"
@@ -152,37 +152,45 @@
         </div>
         <div class="screen-tabs" role="tablist" aria-label="App screens">
           <button
+            id="hero-tab-0"
             class="screen-tab"
             type="button"
             role="tab"
             aria-selected="true"
+            aria-controls="hero-phone-panel"
             data-src="assets/screen-shield.webp"
             data-alt="ChristGate sky-blue Screen Time shield reading ChristGate first, Scrolling second"
             data-caption="The Screen Time shield intercepts reflex taps."
           >Shield</button>
           <button
+            id="hero-tab-1"
             class="screen-tab"
             type="button"
             role="tab"
             aria-selected="false"
+            aria-controls="hero-phone-panel"
             data-src="assets/screen-bible-clouds.webp"
             data-alt="3D leather and gold World English Bible resting in sunlit clouds"
             data-caption="Your 3D leather Bible opens above the clouds."
           >3D Bible</button>
           <button
+            id="hero-tab-2"
             class="screen-tab"
             type="button"
             role="tab"
             aria-selected="false"
+            aria-controls="hero-phone-panel"
             data-src="assets/screen-verses.webp"
             data-alt="Psalm 23 verse one with illuminating study commentary"
             data-caption="Press and hold to read three verses word by word."
           >Verses</button>
           <button
+            id="hero-tab-3"
             class="screen-tab"
             type="button"
             role="tab"
             aria-selected="false"
+            aria-controls="hero-phone-panel"
             data-src="assets/screen-dashboard.webp"
             data-alt="ChristGate Today dashboard showing guarded apps, verses read, and time redeemed"
             data-caption="Your daily progress and redeemed minutes."
@@ -205,10 +213,12 @@
           <ol class="step-list" role="tablist" aria-label="Four steps of the ChristGate pause">
             <li>
               <button
+                id="step-tab-0"
                 class="step-btn"
                 type="button"
                 role="tab"
                 aria-selected="true"
+                aria-controls="walkthrough-phone-panel"
                 data-src="assets/screen-hand.webp"
                 data-alt="Pause for Christ before you scroll screen with reaching hand"
               >
@@ -221,10 +231,12 @@
             </li>
             <li>
               <button
+                id="step-tab-1"
                 class="step-btn"
                 type="button"
                 role="tab"
                 aria-selected="false"
+                aria-controls="walkthrough-phone-panel"
                 data-src="assets/screen-shield.webp"
                 data-alt="ChristGate Screen Time shield with Read Word and Close the app buttons"
               >
@@ -237,10 +249,12 @@
             </li>
             <li>
               <button
+                id="step-tab-2"
                 class="step-btn"
                 type="button"
                 role="tab"
                 aria-selected="false"
+                aria-controls="walkthrough-phone-panel"
                 data-src="assets/screen-bible-clouds.webp"
                 data-alt="3D leather and gold Bible waiting to be swiped open"
               >
@@ -253,10 +267,12 @@
             </li>
             <li>
               <button
+                id="step-tab-3"
                 class="step-btn"
                 type="button"
                 role="tab"
                 aria-selected="false"
+                aria-controls="walkthrough-phone-panel"
                 data-src="assets/screen-verses.webp"
                 data-alt="Verse 1 of 3 reading screen with Psalm 23 and verse insight"
               >
@@ -269,7 +285,7 @@
             </li>
           </ol>
 
-          <div class="walkthrough-stage">
+          <div class="walkthrough-stage" id="walkthrough-phone-panel" role="tabpanel" aria-labelledby="step-tab-0">
             <div class="iphone-frame">
               <div class="iphone-screen">
                 <img
@@ -316,7 +332,7 @@
           <div class="edition-list">
             <div class="edition-item">
               <h3>Four Bible traditions</h3>
-              <p>Protestant Classic (66 books), Catholic Complete (73 books), Darby Study, and Orthodox Tradition.</p>
+              <p>Protestant Classic, Catholic Canon (with 73-book French edition), Darby Study, and Orthodox Tradition.</p>
             </div>
             <div class="edition-item">
               <h3>Insights &amp; private notes</h3>
@@ -325,7 +341,7 @@
           </div>
 
           <p class="lang-line">
-            <strong>10 offline languages bundled inside the app:</strong> English, French, Spanish, Portuguese, German, Italian, Korean, Dutch, Polish, and Indonesian.
+            <strong>10 offline languages bundled inside the app:</strong> English, French, Spanish, Portuguese, German, Italian, Korean, Dutch, Polish, and Filipino.
           </p>
         </div>
       </div>
@@ -362,6 +378,7 @@
               <span>$24.99/yr, no trial</span>
             </li>
           </ul>
+          <p class="pricing-note">US Tier-1 prices shown; localized App Store pricing applies automatically.</p>
         </div>
       </div>
     </section>
@@ -403,7 +420,7 @@
     <div class="wrap footer-row">
       <div class="footer-brand">
         <img src="assets/icon-192.png" alt="" width="24" height="24" />
-        <span>&copy; 2026 ChristGate &mdash; Eric Ciccotti (<code>com.ericciccotti.versegate</code>)</span>
+        <span>&copy; 2026 ChristGate &mdash; Eric Ciccotti</span>
       </div>
       <div class="footer-links">
         <a href="support.html">Support</a>

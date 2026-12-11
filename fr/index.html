@@ -19,12 +19,12 @@
   <meta property="og:title" content="ChristGate : Bloqueur d'applis &amp; Bible sur iPhone" />
   <meta property="og:description" content="ChristGate d'abord. Le scroll ensuite. Transforme chaque distraction en lecture biblique hors-ligne en 10 langues." />
   <meta property="og:url" content="https://christgateapp.github.io/fr/" />
-  <meta property="og:image" content="https://christgateapp.github.io/assets/02_christgate_first.jpg" />
+  <meta property="og:image" content="https://christgateapp.github.io/assets/og-card.jpg" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ChristGate : Bloqueur d'applis &amp; Bible sur iPhone" />
   <meta name="twitter:description" content="Une porte paisible Temps d'&eacute;cran avec Bibles compl&egrave;tes hors-ligne en 10 langues. Z&eacute;ro pub, z&eacute;ro tracking." />
-  <meta name="twitter:image" content="https://christgateapp.github.io/assets/02_christgate_first.jpg" />
+  <meta name="twitter:image" content="https://christgateapp.github.io/assets/og-card.jpg" />
 
   <link rel="icon" type="image/png" href="../assets/icon-192.png" />
   <link rel="apple-touch-icon" href="../assets/icon-512.png" />
@@ -63,7 +63,40 @@
       "price": "0",
       "priceCurrency": "EUR"
     },
-    "inLanguage": "fr"
+    "inLanguage": ["fr", "en", "es", "pt", "de", "it", "ko", "nl", "pl", "fil"]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qu'est-ce que ChristGate ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ChristGate : Bloqueur & Bible est un sanctuaire Temps d'écran pour iPhone créé par Eric Ciccotti pour remplacer le scroll automatique par quelques versets de la Bible et un temps de prière."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qu'est-ce qui reste gratuit sans abonnement ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le lecteur biblique hors-ligne en 10 langues, le marque-page automatique et tes notes personnelles restent 100 % gratuits à vie et sans publicité."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ChristGate suit-il mes applications ou exige-t-il un compte ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non. Aucun compte, aucun traceur publicitaire, aucune collecte de données. Les jetons Temps d'écran FamilyControls ne quittent jamais ton iPhone."
+        }
+      }
+    ]
   }
   </script>
 </head>
@@ -105,7 +138,7 @@
       </div>
 
       <div class="hero-device-col">
-        <div class="iphone-frame">
+        <div class="iphone-frame" id="hero-phone-panel" role="tabpanel" aria-labelledby="hero-tab-0">
           <div class="iphone-screen">
             <img
               id="hero-phone-img"
@@ -118,37 +151,45 @@
         </div>
         <div class="screen-tabs" role="tablist" aria-label="&Eacute;crans de l'application">
           <button
+            id="hero-tab-0"
             class="screen-tab"
             type="button"
             role="tab"
             aria-selected="true"
+            aria-controls="hero-phone-panel"
             data-src="../assets/screen-shield.webp"
             data-alt="Bouclier Temps d'&eacute;cran bleu ciel ChristGate"
             data-caption="Le bouclier Temps d'&eacute;cran coupe le geste r&eacute;flexe."
           >Bouclier</button>
           <button
+            id="hero-tab-1"
             class="screen-tab"
             type="button"
             role="tab"
             aria-selected="false"
+            aria-controls="hero-phone-panel"
             data-src="../assets/screen-bible-clouds.webp"
             data-alt="Bible 3D cuir et or pos&eacute;e dans les nuages"
             data-caption="Ta Bible cuir et or s'ouvre au-dessus des nuages."
           >Bible 3D</button>
           <button
+            id="hero-tab-2"
             class="screen-tab"
             type="button"
             role="tab"
             aria-selected="false"
+            aria-controls="hero-phone-panel"
             data-src="../assets/screen-verses.webp"
             data-alt="Lecture du Psaume 23 verset par verset avec &eacute;clairage"
             data-caption="Maintiens la page pour lire trois versets mot &agrave; mot."
           >Versets</button>
           <button
+            id="hero-tab-3"
             class="screen-tab"
             type="button"
             role="tab"
             aria-selected="false"
+            aria-controls="hero-phone-panel"
             data-src="../assets/screen-dashboard.webp"
             data-alt="Tableau de bord Aujourd'hui ChristGate"
             data-caption="Suivi quotidien et minutes rachet&eacute;es."
@@ -171,10 +212,12 @@
           <ol class="step-list" role="tablist" aria-label="Les 4 &eacute;tapes de ChristGate">
             <li>
               <button
+                id="step-tab-0"
                 class="step-btn"
                 type="button"
                 role="tab"
                 aria-selected="true"
+                aria-controls="walkthrough-phone-panel"
                 data-src="../assets/screen-hand.webp"
                 data-alt="&Eacute;cran d'accueil ChristGate invitant &agrave; faire pause avant le scroll"
               >
@@ -187,10 +230,12 @@
             </li>
             <li>
               <button
+                id="step-tab-1"
                 class="step-btn"
                 type="button"
                 role="tab"
                 aria-selected="false"
+                aria-controls="walkthrough-phone-panel"
                 data-src="../assets/screen-shield.webp"
                 data-alt="Bouclier bleu ciel ChristGate avec bouton Lire la Parole"
               >
@@ -203,10 +248,12 @@
             </li>
             <li>
               <button
+                id="step-tab-2"
                 class="step-btn"
                 type="button"
                 role="tab"
                 aria-selected="false"
+                aria-controls="walkthrough-phone-panel"
                 data-src="../assets/screen-bible-clouds.webp"
                 data-alt="Bible 3D cuir et or pr&ecirc;te &agrave; &ecirc;tre ouverte"
               >
@@ -219,10 +266,12 @@
             </li>
             <li>
               <button
+                id="step-tab-3"
                 class="step-btn"
                 type="button"
                 role="tab"
                 aria-selected="false"
+                aria-controls="walkthrough-phone-panel"
                 data-src="../assets/screen-verses.webp"
                 data-alt="Lecture de versets avec commentaire biblique"
               >
@@ -235,7 +284,7 @@
             </li>
           </ol>
 
-          <div class="walkthrough-stage">
+          <div class="walkthrough-stage" id="walkthrough-phone-panel" role="tabpanel" aria-labelledby="step-tab-0">
             <div class="iphone-frame">
               <div class="iphone-screen">
                 <img
@@ -282,7 +331,7 @@
           <div class="edition-list">
             <div class="edition-item">
               <h3>Quatre traditions fid&egrave;les</h3>
-              <p>Protestante (66 livres), Catholique compl&egrave;te (73 livres), &Eacute;tude Darby et Tradition Orthodoxe.</p>
+              <p>Protestante (Louis Segond 1910, 66 livres), Catholique (Crampon, 73 livres), &Eacute;tude Darby et Tradition Orthodoxe (73 livres).</p>
             </div>
             <div class="edition-item">
               <h3>&Eacute;clairages &amp; notes priv&eacute;es</h3>
@@ -291,7 +340,7 @@
           </div>
 
           <p class="lang-line">
-            <strong>10 langues hors-ligne int&eacute;gr&eacute;es&nbsp;:</strong> fran&ccedil;ais, anglais, espagnol, portugais, allemand, italien, cor&eacute;en, n&eacute;erlandais, polonais et indon&eacute;sien.
+            <strong>10 langues hors-ligne int&eacute;gr&eacute;es&nbsp;:</strong> fran&ccedil;ais, anglais, espagnol, portugais, allemand, italien, cor&eacute;en, n&eacute;erlandais, polonais et filipino.
           </p>
         </div>
       </div>
@@ -317,17 +366,18 @@
           <ul class="pricing-rows">
             <li>
               <strong>Alliance Annuelle</strong>
-              <span>7 jours offerts, puis 49,99&nbsp;$/an (ou tarif local)</span>
+              <span>7&nbsp;j. offerts, puis 49,99&nbsp;$/an</span>
             </li>
             <li>
               <strong>Alliance Hebdomadaire</strong>
-              <span>6,99&nbsp;$/semaine, sans engagement</span>
+              <span>6,99&nbsp;$/sem., sans engagement</span>
             </li>
             <li>
               <strong>Offre Fondateur (-50&nbsp;%)</strong>
-              <span>24,99&nbsp;$/an, sans p&eacute;riode d&rsquo;essai</span>
+              <span>24,99&nbsp;$/an, sans essai</span>
             </li>
           </ul>
+          <p class="pricing-note">Tarifs US Tier-1 affich&eacute;s&nbsp;; l&rsquo;App Store applique automatiquement votre devise locale.</p>
         </div>
       </div>
     </section>
@@ -369,7 +419,7 @@
     <div class="wrap footer-row">
       <div class="footer-brand">
         <img src="../assets/icon-192.png" alt="" width="24" height="24" />
-        <span>&copy; 2026 ChristGate &mdash; Eric Ciccotti (<code>com.ericciccotti.versegate</code>)</span>
+        <span>&copy; 2026 ChristGate &mdash; Eric Ciccotti</span>
       </div>
       <div class="footer-links">
         <a href="../support.html">Assistance</a>

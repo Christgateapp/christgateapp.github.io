@@ -539,10 +539,10 @@ summary:focus-visible {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: 16px;
+  gap: 12px;
   padding: 12px 0;
   border-bottom: 1px solid var(--rule);
-  font-size: 0.94rem;
+  font-size: 0.91rem;
 }
 
 .pricing-rows strong {
@@ -553,6 +553,13 @@ summary:focus-visible {
 .pricing-rows span {
   color: var(--ink-2);
   text-align: right;
+}
+
+.pricing-note {
+  margin: 12px 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-3);
+  line-height: 1.45;
 }
 
 /* FAQ Accordion */
@@ -658,6 +665,11 @@ summary:focus-visible {
 .doc-section li {
   color: var(--ink-2);
   font-size: 0.97rem;
+  overflow-wrap: anywhere;
+}
+
+.doc-section a {
+  overflow-wrap: anywhere;
 }
 
 .doc-section p:last-child,
@@ -676,11 +688,13 @@ summary:focus-visible {
 
 code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.88em;
+  font-size: 0.86em;
   background: var(--vellum-2);
   padding: 2px 6px;
   border-radius: 5px;
   color: var(--ink);
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 /* Footer */
